@@ -31,3 +31,4 @@ public class Balkendiagramm {
         } while (IO.readBoolean());
     }
 }
+
