@@ -12,7 +12,7 @@ public class Verdoppeln {
             System.out.print("Wie viele Werte? ");
             double werte = IO.readDouble();
 
-            final List<Double> listOfWerten = new ArrayList<>();
+            final  List<Double> listOfWerten = new ArrayList<>();
 
             /* Eingaben des Anwenders. */
             double wert = 0;
