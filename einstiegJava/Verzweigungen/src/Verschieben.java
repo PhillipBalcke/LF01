@@ -17,7 +17,6 @@ public class Verschieben {
         System.out.print("Soll nach rechts[r] oder nach links [l] verschoben werden?");
         String richtung = IO.readString();
 
-
         double[] verschoben = new double[anzahl];
 
         if (anzahl > 0) {
